@@ -1,0 +1,41 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncb
+*.log
+*.pdb
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+
+# Build results
+bin/
+obj/
+out/
+
+# NuGet packages
+*.nupkg
+packages/
+# The packages folder can be ignored if using PackageReference in csproj
+
+# Rider IDE
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# User-specific files
+*.local
+*.env
+
+# ASP.NET / Visual Studio web files
+wwwroot/lib/
+
+# EF Core Migrations database
+*.db
